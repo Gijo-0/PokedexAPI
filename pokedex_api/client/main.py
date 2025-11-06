@@ -67,7 +67,7 @@ def show_pokemon(id_or_name):
 def main():
     print("Pokédex Client (proxy) - conectando em", API_URL)
     offset = 0
-    limit = 100  # agora mostra 100 pokémons por página
+    limit = 100  # agora mostra 100 pokémons por página (nos primeiros testes eu fiz com apenas 20 porem eu achei muito pouco exibir 20 por 20 de mais de 1000 pokémons)
     total_count = None
 
     while True:
